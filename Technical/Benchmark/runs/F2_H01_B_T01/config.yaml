@@ -1,0 +1,51 @@
+{
+  "language": "it",
+  "data_source": "local",
+  "project_name": "SRR4875279",
+  "hosts": [
+    "sus_scrofa"
+  ],
+  "filter_human": true,
+  "host_sensitivity": "very-sensitive-local",
+  "paths": {
+    "layout": "managed",
+    "work_dir": "./pmn_work",
+    "local_reads_dir": "$CLOUD_ROOT/corse/F2_H01_B_T01/reads",
+    "srr_list": ""
+  },
+  "profiling": {
+    "tool": "both",
+    "metaphlan_index": "mpa_vJan25_CHOCOPhlAnSGB_202503",
+    "kraken_confidence": 0.5,
+    "bracken_readlen": 150,
+    "bracken_min_reads": 10,
+    "abundance_threshold_pct": 0.1
+  },
+  "motore": {
+    "metaphlan_modo": "fette",
+    "kraken_db": "completo",
+    "virus": false,
+    "processori": 4
+  },
+  "execution": {
+    "scheduler": "local",
+    "threads": 4
+  },
+  "cleanup": {
+    "keep_trimmed": false,
+    "keep_host_reads": false
+  },
+  "triage": {
+    "enabled": false
+  },
+  "analysis": {
+    "biomni": {
+      "enabled": false
+    }
+  },
+  "app": {
+    "prodotto": "maiale",
+    "cartella_read": "$CLOUD_ROOT/corse/F2_H01_B_T01/reads",
+    "scelte": true
+  }
+}

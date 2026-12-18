@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "bash",
+    "$CLOUD_ROOT/strumenti/classica.sh",
+    "SRR4875279"
+  ],
+  "pmn_home": "$CLOUD_ROOT/ambiente",
+  "standard": "$CLOUD_ROOT/metaphlan_standard",
+  "eseguibili": {
+    "PMN_ROOT": "$CLOUD_ROOT/codice",
+    "PMN_ENVS": "$CLOUD_ROOT/ambiente/mamba/envs",
+    "PMN_MPA_DB": "$CLOUD_ROOT/ambiente/db/metaphlan",
+    "PMN_FETTE": "$CLOUD_ROOT/ambiente/db/fette",
+    "PMN_KRAKEN_COMPLETO": "$CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626",
+    "PMN_KRAKEN_RAPIDO": "$CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_08gb_20260626",
+    "PMN_OSPITE": "$CLOUD_ROOT/ambiente/db/ospite",
+    "PMN_PROVA": "$CLOUD_ROOT/ambiente/db/prova",
+    "PMN_TMP": "$CLOUD_ROOT/ambiente/tmp"
+  },
+  "cwd": "$CLOUD_ROOT/corse/F2_H01_A_T02"
+}

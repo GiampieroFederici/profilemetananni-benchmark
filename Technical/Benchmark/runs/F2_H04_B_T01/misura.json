@@ -1,0 +1,76 @@
+{
+  "comando": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "$CLOUD_ROOT/ambiente/bin/pmn-motore",
+    "esegui",
+    "--progetto",
+    "$CLOUD_ROOT/corse/F2_H04_B_T01/config.yaml"
+  ],
+  "uscita": 0,
+  "arresto": null,
+  "limite_s": 10448,
+  "tempo_processo_s": 2279.777088556002,
+  "cpu_utente_s": 6063.816509,
+  "cpu_sistema_s": 127.37684899999999,
+  "maxrss_processo_KiB": 112763004,
+  "picco_PSS_campionato_KiB": {
+    "Pss": 112784205,
+    "Pss_Anon": 346364,
+    "Pss_File": 112437841,
+    "Pss_Shmem": 0
+  },
+  "picco_PSS_fino_ai_profili_KiB": {
+    "Pss": 112784205,
+    "Pss_Anon": 346364,
+    "Pss_File": 112437841,
+    "Pss_Shmem": 0
+  },
+  "minimo_disco_libero_byte": 193241055232,
+  "periodo_PSS_s": 1,
+  "sfasamento_massimo_campionamento_s": 1.0456264710010146,
+  "campioni_PSS_validi": 2273,
+  "campioni_PSS_mancanti": 0,
+  "monotono_avvio": 19585.603852054,
+  "inizio_fasi": {
+    "pulizia": 19585.924849882,
+    "ospite": 19727.791478605,
+    "controllo_qualita": 20733.844259079,
+    "metaphlan": 20736.054257964,
+    "kraken": 21242.883797899,
+    "riepilogo": 21861.170352086,
+    "referto": 21864.730210084
+  },
+  "chiusura_file_nativi": {
+    "metaphlan": 21242.302822973,
+    "kraken": 21861.156849222
+  },
+  "cgroup_prima": {
+    "memory.max": "267166113792",
+    "memory.current": "23529238528",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 29976887409\nuser_usec 23294768847\nsystem_usec 6682118561\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "cgroup_dopo": {
+    "memory.max": "267166113792",
+    "memory.current": "151111581696",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 36712875527\nuser_usec 29428348617\nsystem_usec 7284526910\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "secondi_per_motore": {
+    "metaphlan": 506.24856500900205,
+    "kraken": 618.2730513229981
+  },
+  "tempo_fino_alle_due_tabelle_s": 2275.231999339998,
+  "avvio_prima_pulizia_s": 0.3209978280028736,
+  "dopo_due_tabelle_s": 4.224091388001398
+}

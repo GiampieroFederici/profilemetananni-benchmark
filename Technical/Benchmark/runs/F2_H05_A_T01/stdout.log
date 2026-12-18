@@ -1,0 +1,41 @@
+PMN_STADIO	pulizia
+2026-12-02 17:57:17 [INFO] Trimming ERR4757815 with fastp ...
+2026-12-02 17:57:38 [INFO] FastQC on ERR4757815 (4 files) ...
+2026-12-02 17:58:13 [ OK ] ERR4757815 trimmed.
+PMN_STADIO	ospite
+2026-12-02 17:58:13 [INFO] Host filtering ERR4757815: pass 1 (bos_taurus) ...
+2026-12-02 17:58:13 [INFO] Host filtering ERR4757815: pass 1, phase 1 of 2 (Bowtie2 --very-fast on all the pairs) ...
+2026-12-02 17:58:44 [INFO] [progress] 24
+2026-12-02 17:59:04 [INFO] Host filtering ERR4757815: pass 1, phase 2 of 2 (Bowtie2 --very-sensitive-local on the pairs left) ...
+2026-12-02 17:59:34 [INFO] [progress] 51
+2026-12-02 18:00:04 [INFO] [progress] 66
+2026-12-02 18:00:34 [INFO] [progress] 81
+2026-12-02 18:00:48 [INFO] Host filtering ERR4757815: pass 2 (homo_sapiens) ...
+2026-12-02 18:01:18 [INFO] [progress] 90
+2026-12-02 18:01:48 [INFO] [progress] 93
+2026-12-02 18:02:18 [INFO] [progress] 97
+2026-12-02 18:02:43 [ OK ] ERR4757815 host-filtered (2 host pass(es)).
+PMN_STADIO	controllo_qualita
+2026-12-02 18:02:44 [INFO] Running MultiQC on $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work ...
+2026-12-02 18:02:46 [ OK ] MultiQC report written to $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work/qc
+PMN_STADIO	metaphlan
+PMN_STADIO	kraken
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work/kraken/ERR4757815.k2report -o $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work/kraken/ERR4757815.bracken -k $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626/database150mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-02-2026 18:18:33
+BRACKEN SUMMARY (Kraken report: $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work/kraken/ERR4757815.k2report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 97 
+	  >> Number of species with reads > threshold: 28 
+	  >> Number of species with reads < threshold: 69 
+    >>> Total reads in sample: 3574488
+	  >> Total reads kept at species level (reads > threshold): 1605816
+	  >> Total reads discarded (species reads < threshold): 155
+	  >> Reads distributed: 1351860
+	  >> Reads not distributed (eg. no species above threshold): 149
+	  >> Unclassified reads: 616508
+BRACKEN OUTPUT PRODUCED: $CLOUD_ROOT/corse/F2_H05_A_T01/pmn_work/kraken/ERR4757815.bracken
+PROGRAM END TIME: 12-02-2026 18:18:33
+  Bracken complete.
+PMN_STADIO	fine_profili

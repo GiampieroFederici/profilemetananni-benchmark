@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "$CLOUD_ROOT/strumenti/esegui_prova.py", line 162, in main
+    host=machine(env)
+         ^^^^^^^^^^^^
+  File "$CLOUD_ROOT/strumenti/prevolo.py", line 196, in machine
+    raise RuntimeError("Disponibili meno di 140 GiB per la prova ad alta RAM")
+RuntimeError: Disponibili meno di 140 GiB per la prova ad alta RAM

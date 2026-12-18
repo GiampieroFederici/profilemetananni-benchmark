@@ -1,0 +1,41 @@
+{
+  "markers": 11412945,
+  "sha256_sorted_names": "fe8636d0685131dc39f57191bde87e27dc058bb32044d567dbde21ba0f760d69",
+  "sha256_sorted_name_sequence_digest_pairs": "2f37e5740f50aa7312885ade4dacadd75bd261f7295ee2b58b89c92ffd1c72f5",
+  "components": [
+    [
+      "fetta1",
+      2021350,
+      2932224600
+    ],
+    [
+      "fetta2",
+      1830626,
+      2979405500
+    ],
+    [
+      "fetta3",
+      2136768,
+      2999882850
+    ],
+    [
+      "fetta4",
+      1440320,
+      2778066664
+    ],
+    [
+      "fetta5",
+      2037634,
+      2999672700
+    ],
+    [
+      "fetta6",
+      1946247,
+      2535229070
+    ]
+  ],
+  "bases": 17224481384,
+  "full_headers_sha256": "ec8203f045074571655f0e402d40bf18c355555849154d4d3f9782fc54422f0c",
+  "headers_with_description": 502952,
+  "whole_index_sequence_comparison": "The later check against the authenticated monolithic index matched all four fingerprint fields. See whole.json."
+}

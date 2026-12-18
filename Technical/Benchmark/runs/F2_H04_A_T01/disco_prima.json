@@ -1,0 +1,19 @@
+{
+  "compressi_byte": 1869747198,
+  "decompressi_byte": 6878460142,
+  "coppie": 12002733,
+  "fase_ospite_byte": 12595726333,
+  "fase_profilo_byte": 11820906988,
+  "margine_report_A_byte": 134217728,
+  "stima_A_byte": 12729944061,
+  "stima_PMN_byte": 20700000000,
+  "riserva_byte": 2147483648,
+  "soglia_byte": 22847483648,
+  "libero_byte": 197616062464,
+  "filesystem": "/dev/sdb ext4   /content",
+  "id_montaggio_uscita": 555,
+  "id_montaggio_ingressi": {
+    "SRR4875292_1.fastq.gz": 555,
+    "SRR4875292_2.fastq.gz": 555
+  }
+}

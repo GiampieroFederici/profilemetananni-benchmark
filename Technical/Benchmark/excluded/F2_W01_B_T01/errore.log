@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "$WSL_HOME/foods_f2_20261201/strumenti_F2_W01_B_T01/esegui_prova.py", line 224, in main
+    cache(refs+raw,out/"cache.tsv")
+  File "$WSL_HOME/foods_f2_20261201/strumenti_F2_W01_B_T01/prevolo.py", line 66, in cache
+    before[p] = resident(f)[0]
+                ^^^^^^^^^^^
+  File "$WSL_HOME/foods_f2_20261201/strumenti_F2_W01_B_T01/prevolo.py", line 54, in resident
+    with mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_COPY) as mapping:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 12] Cannot allocate memory

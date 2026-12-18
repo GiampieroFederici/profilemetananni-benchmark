@@ -1,0 +1,65 @@
+PMN_STADIO	pulizia
+2026-12-02 15:57:07 [INFO] Trimming SRR4875292 with fastp ...
+2026-12-02 15:57:50 [INFO] FastQC on SRR4875292 (4 files) ...
+2026-12-02 15:59:10 [ OK ] SRR4875292 trimmed.
+PMN_STADIO	ospite
+2026-12-02 15:59:10 [INFO] Host filtering SRR4875292: pass 1 (sus_scrofa) ...
+2026-12-02 15:59:10 [INFO] Host filtering SRR4875292: pass 1, phase 1 of 2 (Bowtie2 --very-fast on all the pairs) ...
+2026-12-02 15:59:40 [INFO] [progress] 2
+2026-12-02 16:00:11 [INFO] [progress] 5
+2026-12-02 16:00:41 [INFO] [progress] 8
+2026-12-02 16:01:11 [INFO] [progress] 10
+2026-12-02 16:01:41 [INFO] [progress] 13
+2026-12-02 16:02:11 [INFO] [progress] 16
+2026-12-02 16:02:41 [INFO] [progress] 19
+2026-12-02 16:03:12 [INFO] [progress] 22
+2026-12-02 16:03:42 [INFO] [progress] 25
+2026-12-02 16:04:12 [INFO] [progress] 28
+2026-12-02 16:04:43 [INFO] [progress] 31
+2026-12-02 16:05:13 [INFO] [progress] 34
+2026-12-02 16:05:43 [INFO] [progress] 37
+2026-12-02 16:06:14 [INFO] [progress] 40
+2026-12-02 16:06:44 [INFO] [progress] 43
+2026-12-02 16:07:15 [INFO] [progress] 45
+2026-12-02 16:07:46 [INFO] [progress] 48
+2026-12-02 16:08:16 [INFO] [progress] 51
+2026-12-02 16:08:47 [INFO] [progress] 54
+2026-12-02 16:09:18 [INFO] [progress] 57
+2026-12-02 16:09:48 [INFO] [progress] 60
+2026-12-02 16:10:19 [INFO] [progress] 63
+2026-12-02 16:10:50 [INFO] [progress] 66
+2026-12-02 16:11:21 [INFO] [progress] 69
+2026-12-02 16:12:04 [INFO] Host filtering SRR4875292: pass 1, phase 2 of 2 (Bowtie2 --very-sensitive-local on the pairs left) ...
+2026-12-02 16:12:34 [INFO] [progress] 76
+2026-12-02 16:13:04 [INFO] [progress] 80
+2026-12-02 16:13:34 [INFO] [progress] 83
+2026-12-02 16:14:04 [INFO] [progress] 88
+2026-12-02 16:14:34 [INFO] [progress] 92
+2026-12-02 16:14:51 [INFO] Host filtering SRR4875292: pass 2 (homo_sapiens) ...
+2026-12-02 16:15:21 [INFO] [progress] 96
+2026-12-02 16:15:51 [INFO] [progress] 99
+2026-12-02 16:15:52 [ OK ] SRR4875292 host-filtered (2 host pass(es)).
+PMN_STADIO	controllo_qualita
+2026-12-02 16:15:53 [INFO] Running MultiQC on $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work ...
+2026-12-02 16:15:55 [ OK ] MultiQC report written to $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/qc
+PMN_STADIO	metaphlan
+PMN_STADIO	kraken
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report -o $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.bracken -k $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626/database150mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-02-2026 16:35:31
+BRACKEN SUMMARY (Kraken report: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 365 
+	  >> Number of species with reads > threshold: 97 
+	  >> Number of species with reads < threshold: 268 
+    >>> Total reads in sample: 2072074
+	  >> Total reads kept at species level (reads > threshold): 844049
+	  >> Total reads discarded (species reads < threshold): 609
+	  >> Reads distributed: 1127451
+	  >> Reads not distributed (eg. no species above threshold): 1422
+	  >> Unclassified reads: 98543
+BRACKEN OUTPUT PRODUCED: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.bracken
+PROGRAM END TIME: 12-02-2026 16:35:31
+  Bracken complete.
+PMN_STADIO	fine_profili

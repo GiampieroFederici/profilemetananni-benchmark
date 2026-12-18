@@ -1,0 +1,26 @@
+{
+  "fastp_version": "1.4.0",
+  "sequencing": "paired end (151 cycles + 151 cycles)",
+  "before_filtering": {
+    "total_reads": 8464690,
+    "total_bases": 1278168190,
+    "q20_bases": 1198418037,
+    "q30_bases": 1128586472,
+    "q20_rate": 0.937606,
+    "q30_rate": 0.882972,
+    "read1_mean_length": 151,
+    "read2_mean_length": 151,
+    "gc_content": 0.370647
+  },
+  "after_filtering": {
+    "total_reads": 7253734,
+    "total_bases": 1054034670,
+    "q20_bases": 1024074089,
+    "q30_bases": 979111238,
+    "q20_rate": 0.971575,
+    "q30_rate": 0.928917,
+    "read1_mean_length": 146,
+    "read2_mean_length": 144,
+    "gc_content": 0.367673
+  }
+}

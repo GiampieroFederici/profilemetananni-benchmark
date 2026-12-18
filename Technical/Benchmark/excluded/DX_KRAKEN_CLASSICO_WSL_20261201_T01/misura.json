@@ -1,0 +1,52 @@
+{
+  "comando": [
+    "bash",
+    "-c",
+    "set -euo pipefail\nsource $WSL_HOME/foods_pmn_4919b2e6/ambiente/installazione.env\nsample=SRR4875279\nr1=$1\nr2=$2\nkr=$PWD/pmn_work/kraken\ndb=$PMN_KRAKEN_COMPLETO\nprintf 'PMN_STADIO\\tkraken\\n'\nset -x\nPATH=\"$PMN_ENVS/pmn_kraken/bin:$PATH\" \"$PMN_ENVS/pmn_kraken/bin/kraken2\" \\\n    --db \"$db\" --memory-mapping --threads 16 --confidence 0.5 --report \"$kr/$sample.k2report\" \\\n    --output - --gzip-compressed --paired \"$r1\" \"$r2\"\nif awk -F'\\t' '$4==\"S\" && $2>=10 {f=1;exit} END {exit !f}' \"$kr/$sample.k2report\"; then\n    PATH=\"$PMN_ENVS/pmn_kraken/bin:$PATH\" \"$PMN_ENVS/pmn_kraken/bin/bracken\" \\\n        -d \"$db\" -i \"$kr/$sample.k2report\" -o \"$kr/$sample.bracken\" -r 150 -l S -t 10\nelse\n    printf 'name\\ttaxonomy_id\\ttaxonomy_lvl\\tkraken_assigned_reads\\tadded_reads\\tnew_est_reads\\tfraction_total_reads\\n' > \"$kr/$sample.bracken\"\nfi",
+    "kraken-classico",
+    "$WSL_HOME/foods_f2_20261201/corse/F2_W01_B_T02/pmn_work/nonhost/SRR4875279_nonhost_1.fastq.gz",
+    "$WSL_HOME/foods_f2_20261201/corse/F2_W01_B_T02/pmn_work/nonhost/SRR4875279_nonhost_2.fastq.gz"
+  ],
+  "uscita": -15,
+  "arresto": "arresto_richiesto",
+  "limite_s": 4577,
+  "tempo_processo_s": 80.219571049,
+  "cpu_utente_s": 0.001202,
+  "cpu_sistema_s": 0.0,
+  "maxrss_processo_KiB": 18468,
+  "picco_PSS_campionato_KiB": {
+    "Pss": 3768665,
+    "Pss_Anon": 182156,
+    "Pss_File": 3586509,
+    "Pss_Shmem": 0
+  },
+  "picco_PSS_fino_ai_profili_KiB": null,
+  "minimo_disco_libero_byte": 842592489472,
+  "periodo_PSS_s": 1,
+  "sfasamento_massimo_campionamento_s": 0.0067255469999985,
+  "campioni_PSS_validi": 81,
+  "campioni_PSS_mancanti": 0,
+  "monotono_avvio": 4.345514167,
+  "inizio_fasi": {
+    "kraken": 4.351553423
+  },
+  "chiusura_file_nativi": {},
+  "cgroup_prima": {
+    "memory.max": "6442450944",
+    "memory.swap.max": "0",
+    "memory.peak": "186023936",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "200000 100000",
+    "cpu.stat": "usage_usec 160096\nuser_usec 78186\nsystem_usec 81909\nnice_usec 84000\nnr_periods 13\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "cgroup_dopo": {
+    "memory.max": "6442450944",
+    "memory.swap.max": "0",
+    "memory.peak": "5954691072",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "200000 100000",
+    "cpu.stat": "usage_usec 13537379\nuser_usec 1132369\nsystem_usec 12405010\nnice_usec 976000\nnr_periods 815\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "comando": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "bash",
+    "$CLOUD_ROOT/strumenti/classica.sh",
+    "SRR4875279"
+  ],
+  "uscita": 0,
+  "arresto": null,
+  "limite_s": 12577,
+  "tempo_processo_s": 1772.9612402250004,
+  "cpu_utente_s": 2293.735838,
+  "cpu_sistema_s": 102.419886,
+  "maxrss_processo_KiB": 112586216,
+  "picco_PSS_campionato_KiB": {
+    "Pss": 112586154,
+    "Pss_Anon": 377204,
+    "Pss_File": 112208950,
+    "Pss_Shmem": 0
+  },
+  "picco_PSS_fino_ai_profili_KiB": {
+    "Pss": 112586154,
+    "Pss_Anon": 377204,
+    "Pss_File": 112208950,
+    "Pss_Shmem": 0
+  },
+  "minimo_disco_libero_byte": 198615265280,
+  "periodo_PSS_s": 1,
+  "sfasamento_massimo_campionamento_s": 1.138719038999625,
+  "campioni_PSS_validi": 1717,
+  "campioni_PSS_mancanti": 0,
+  "monotono_avvio": 12956.650704127,
+  "inizio_fasi": {
+    "pulizia": 12956.655729719,
+    "ospite": 13002.877187187,
+    "controllo_qualita": 13435.107745953,
+    "metaphlan": 13437.309571068,
+    "kraken": 13719.492520339,
+    "fine_profili": 14729.605496038
+  },
+  "chiusura_file_nativi": {
+    "metaphlan": 13710.73028631,
+    "kraken": 14729.595568366
+  },
+  "cgroup_prima": {
+    "memory.max": "267166113792",
+    "memory.current": "22108401664",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 16767621934\nuser_usec 12607857093\nsystem_usec 4159764841\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "cgroup_dopo": {
+    "memory.max": "267166113792",
+    "memory.current": "150623989760",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 20112474914\nuser_usec 14973470054\nsystem_usec 5139004859\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "secondi_per_motore": {
+    "metaphlan": 273.42071524199855,
+    "kraken": 1010.1030480270001
+  },
+  "tempo_fino_alle_due_tabelle_s": 1772.9398386470002,
+  "avvio_prima_pulizia_s": 0.005025591999583412,
+  "dopo_due_tabelle_s": 0.016375986000639386
+}

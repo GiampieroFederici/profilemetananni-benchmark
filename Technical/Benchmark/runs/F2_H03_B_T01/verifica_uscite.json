@@ -1,0 +1,38 @@
+{
+  "coppie": 984860,
+  "R1_sha256_decompresso": "0f0faf8f975df234bc0b09406864176871a22b8c6e6b4ab291df69a9d4dbb3d5",
+  "R2_sha256_decompresso": "ec77a98db9e09a66feb969a8c42a7047ab1e08f842a3fc8473c24a650ddf6518",
+  "specie_MetaPhlAn": 27,
+  "percentuale_UNCLASSIFIED_MetaPhlAn": 32.39694,
+  "specie_Bracken": 126,
+  "denominatore_Bracken_new_est_reads": 852076,
+  "Kraken_classificate": 856857,
+  "Kraken_non_classificate": 128003,
+  "sha256_uscite": {
+    "pmn_work/metaphlan/SRR4875279_profile.txt": "d56a600c9c1d8d57397618ae25ed0261c94f6168805ef7ef9e4a229fcfc2d3f3",
+    "pmn_work/kraken/SRR4875279.bracken": "e71eca7d12b55478e3e4e30c7c504819886a8340554f76923c3eaef8abfcfd27",
+    "pmn_work/kraken/SRR4875279.k2report": "32622496683784545c0c33ad46fbc62ca36e2cece7178e6c34192293a826f224",
+    "risultati/tabelle/metaphlan_matrix.tsv": "46147ab7df5dcb51a22809270ff7a3b029f6d617acdac7bde883adc98add778f",
+    "risultati/tabelle/kraken_matrix_taxa.tsv": "e63979ee5ce9bdb403b0eab2ee90d9cfbce3cd6df323b283c683136d709474dd",
+    "risultati/tabelle/parameters.tsv": "fe27fcd375cde51db67d882b39041c0c29d8f7693522959b3dbf6c2347804574"
+  },
+  "oom_prima": {
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "oom_dopo": {
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "cpu": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "thread_Bowtie2": 4,
+  "thread_Kraken": 4,
+  "libreria_pmn_mappata": false
+}

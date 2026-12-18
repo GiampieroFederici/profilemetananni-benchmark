@@ -1,0 +1,13 @@
+{
+  "url": "https://cmprod1.cibio.unitn.it/biobakery4/metaphlan_databases/bowtie2_indexes/mpa_vJan25_CHOCOPhlAnSGB_202503_bt2.tar",
+  "byte_archivio": 35057633280,
+  "md5_archivio": "75810d09663cb0fe10eb063584ed1eaa",
+  "sha256_file": {
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.1.bt2l": "aa5abf2cef5403589fc0c930a804e1532f19570215468130e43487d5dfb3ddb4",
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.2.bt2l": "733defb2c4370bf7d8c16d4b66443ec5c66e19c533a2045b022ad29e7570a825",
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.3.bt2l": "1a7311ccfabf8840d031c4a04c31d9b9d71a6c0b09003234fdbd67102d5a7bdf",
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.4.bt2l": "4b8efbefcf2b409a09dff555abd702923ae8b11ea252dba9bd3263821227c05f",
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.rev.1.bt2l": "417b49a603fb3c2e8bbf5e064ea7448d68dcf378b8d403ff109dc33d07ffc955",
+    "mpa_vJan25_CHOCOPhlAnSGB_202503.rev.2.bt2l": "e237e8099338fb99d0fa0771e04e6d0ae264458f31f4bd645cff9f222032ec86"
+  }
+}

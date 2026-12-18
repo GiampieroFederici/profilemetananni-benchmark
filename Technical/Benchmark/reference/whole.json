@@ -1,0 +1,21 @@
+{
+  "whole": {
+    "components": [
+      [
+        "mpa_vJan25_CHOCOPhlAnSGB_202503",
+        11412945,
+        17224481384
+      ]
+    ],
+    "markers": 11412945,
+    "bases": 17224481384,
+    "sha256_sorted_names": "fe8636d0685131dc39f57191bde87e27dc058bb32044d567dbde21ba0f760d69",
+    "sha256_sorted_name_sequence_digest_pairs": "2f37e5740f50aa7312885ade4dacadd75bd261f7295ee2b58b89c92ffd1c72f5"
+  },
+  "matching_split": {
+    "markers": true,
+    "bases": true,
+    "sha256_sorted_names": true,
+    "sha256_sorted_name_sequence_digest_pairs": true
+  }
+}

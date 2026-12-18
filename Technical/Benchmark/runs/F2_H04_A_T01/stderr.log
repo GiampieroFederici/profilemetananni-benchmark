@@ -1,0 +1,95 @@
++ stadio pulizia
++ printf 'PMN_STADIO\t%s\n' pulizia
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_trim/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ bash $CLOUD_ROOT/codice/steps/20_trim.sh --sample SRR4875292 --in1 $CLOUD_ROOT/corse/F2_H04_A_T01/reads/SRR4875292_1.fastq.gz --in2 $CLOUD_ROOT/corse/F2_H04_A_T01/reads/SRR4875292_2.fastq.gz --out $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim --threads 4
+Read1 before filtering:
+total reads: 12002733
+total bases: 1514337441
+Q20 bases: 1494247736(98.6734%)
+Q30 bases: 1457262809(96.231%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 12002733
+total bases: 1515016448
+Q20 bases: 1469621766(97.0037%)
+Q30 bases: 1406952894(92.8672%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 9754947
+total bases: 1306312782
+Q20 bases: 1302280036(99.6913%)
+Q30 bases: 1284267275(98.3124%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 9754947
+total bases: 1286229310
+Q20 bases: 1277889110(99.3516%)
+Q30 bases: 1246610417(96.9198%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 19509894
+reads failed due to low quality: 2508
+reads failed due to too many N: 0
+reads failed due to too short: 4491814
+reads failed due to adapter dimer: 1250
+reads with adapter trimmed: 72624
+bases trimmed due to adapters: 2253853
+
+Duplication rate: 2.15582%
+
+Insert size peak (evaluated by paired-end reads): 151
+
+JSON report: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_fastp.json
+HTML report: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_fastp.html
+
+fastp -i $CLOUD_ROOT/corse/F2_H04_A_T01/reads/SRR4875292_1.fastq.gz -I $CLOUD_ROOT/corse/F2_H04_A_T01/reads/SRR4875292_2.fastq.gz -o $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/.SRR4875292_trim_1.part.fastq.gz -O $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/.SRR4875292_trim_2.part.fastq.gz --cut_right --cut_window_size 4 --cut_mean_quality 20 --length_required 70 --thread 4 --json $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_fastp.json --html $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_fastp.html 
+fastp v1.4.0, time used: 43 seconds
++ host=()
++ [[ -n sus_scrofa ]]
++ host+=(--index "$PMN_OSPITE/$animale/$animale" --prefilter very-fast)
++ host+=(--index "$PMN_OSPITE/homo_sapiens/homo_sapiens")
++ stadio ospite
++ printf 'PMN_STADIO\t%s\n' ospite
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_hostfilter/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ bash $CLOUD_ROOT/codice/steps/21_hostfilter.sh --sample SRR4875292 --in1 $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_trim_1.fastq.gz --in2 $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_trim_2.fastq.gz --index $CLOUD_ROOT/ambiente/db/ospite/sus_scrofa/sus_scrofa --prefilter very-fast --index $CLOUD_ROOT/ambiente/db/ospite/homo_sapiens/homo_sapiens --threads 4 --preset very-sensitive-local --out $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost --log-dir $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/hostfilter_logs
++ rm -- $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_trim_1.fastq.gz $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/trim/SRR4875292_trim_2.fastq.gz
++ stadio controllo_qualita
++ printf 'PMN_STADIO\t%s\n' controllo_qualita
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_qc/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ bash $CLOUD_ROOT/codice/steps/22_multiqc.sh --in $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work --out $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/qc --title SRR4875292
+
+/// MultiQC 🔍 v1.35
+
+     update_config | Report title: SRR4875292
+       file_search | Search path: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work
+           bowtie2 | Found 3 reports
+             fastp | Found 1 reports
+            fastqc | Found 4 reports
+     write_results | Data        : pmn_work/qc/SRR4875292_multiqc_report_data
+     write_results | Report      : pmn_work/qc/SRR4875292_multiqc_report.html
+           multiqc | MultiQC complete
++ r1=$CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_1.fastq.gz
++ r2=$CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_2.fastq.gz
++ stadio metaphlan
++ printf 'PMN_STADIO\t%s\n' metaphlan
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_metaphlan/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ $CLOUD_ROOT/ambiente/mamba/envs/pmn_metaphlan/bin/metaphlan $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_1.fastq.gz,$CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_2.fastq.gz --input_type fastq --nproc 4 --mapout $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/metaphlan/SRR4875292.bowtie2.bz2 --db_dir $CLOUD_ROOT/metaphlan_standard --index mpa_vJan25_CHOCOPhlAnSGB_202503 --offline --sample_id SRR4875292 -o $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/metaphlan/SRR4875292_profile.txt
+Wed Dec  2 16:21:56 2026: [Warning] The metagenome profile contains clades that represent multiple species merged into a single representant. An additional column listing the merged species is added to the MetaPhlAn output.
++ stadio kraken
++ printf 'PMN_STADIO\t%s\n' kraken
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_kraken/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ $CLOUD_ROOT/ambiente/mamba/envs/pmn_kraken/bin/kraken2 --db $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626 --memory-mapping --threads 4 --confidence 0.5 --report $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report --output - --gzip-compressed --paired $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_1.fastq.gz $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/nonhost/SRR4875292_nonhost_2.fastq.gz
+Loading database information... done.
+2072074 sequences (578.58 Mbp) processed in 554.737s (224.1 Kseq/m, 62.58 Mbp/m).
+  1973531 sequences classified (95.24%)
+  98543 sequences unclassified (4.76%)
++ awk '-F\t' '$4=="S" && $2>=10 {f=1;exit} END {exit !f}' $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report
++ PATH=$CLOUD_ROOT/ambiente/mamba/envs/pmn_kraken/bin:/opt/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin
++ $CLOUD_ROOT/ambiente/mamba/envs/pmn_kraken/bin/bracken -d $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626 -i $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report -o $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.bracken -r 150 -l S -t 10
+>> Checking report file: $CLOUD_ROOT/corse/F2_H04_A_T01/pmn_work/kraken/SRR4875292.k2report
++ stadio fine_profili
++ printf 'PMN_STADIO\t%s\n' fine_profili

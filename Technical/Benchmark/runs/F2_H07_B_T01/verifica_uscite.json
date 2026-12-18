@@ -1,0 +1,38 @@
+{
+  "coppie": 7919116,
+  "R1_sha256_decompresso": "dac459b59b5cbc5331f7d7f261ff3e525bc0441c09fc9c8b8331c70de3636c65",
+  "R2_sha256_decompresso": "26f7781579143d4ba309a9405e1a98ca0a729e57af166e5c74b93e928671dc0b",
+  "specie_MetaPhlAn": 9,
+  "percentuale_UNCLASSIFIED_MetaPhlAn": 13.527583,
+  "specie_Bracken": 15,
+  "denominatore_Bracken_new_est_reads": 7819539,
+  "Kraken_classificate": 7820016,
+  "Kraken_non_classificate": 99100,
+  "sha256_uscite": {
+    "pmn_work/metaphlan/ERR2984773_profile.txt": "6d1570f78733b5ce7568d06e9ecb108296b7a7f2291660c574a2ffa577f5e3af",
+    "pmn_work/kraken/ERR2984773.bracken": "40f5d6d1377d712fc01d2864868049360e243c381d13649a3fbeddb03a2dbf84",
+    "pmn_work/kraken/ERR2984773.k2report": "50667d3bfbb0cad7d029cb20d39fc317b47ef367a948ecf8619f4456cad29175",
+    "risultati/tabelle/metaphlan_matrix.tsv": "4dbfc5a82873b9ea5449a56434825ba85bd632045366c667b6010ae756088d64",
+    "risultati/tabelle/kraken_matrix_taxa.tsv": "519af906638c94a59b7923d6552713f481997cfbc57c580727bdbe955f33b9ad",
+    "risultati/tabelle/parameters.tsv": "14efd64703aa24fe71dc1a3bb608976d4a78c609d32c4eadc0348ef45d0f5922"
+  },
+  "oom_prima": {
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "oom_dopo": {
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "cpu": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "thread_Bowtie2": 4,
+  "thread_Kraken": 4,
+  "libreria_pmn_mappata": false
+}

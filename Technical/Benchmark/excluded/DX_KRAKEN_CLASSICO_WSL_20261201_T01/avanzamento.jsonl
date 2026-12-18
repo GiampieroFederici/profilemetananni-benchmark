@@ -1,0 +1,17 @@
+{"s": 0.01, "pos_gzip": [0, 0], "frazione_minima": 0.0, "io": "8:48 rbytes=175095808 wbytes=0 rios=848 wios=0 dbytes=0 dios=0"}
+{"s": 5.01, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=507707392 wbytes=0 rios=21566 wios=0 dbytes=0 dios=0"}
+{"s": 10.01, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=834596864 wbytes=0 rios=41566 wios=0 dbytes=0 dios=0"}
+{"s": 15.01, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=1160994816 wbytes=0 rios=61566 wios=0 dbytes=0 dios=0"}
+{"s": 20.01, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=1487249408 wbytes=0 rios=81566 wios=0 dbytes=0 dios=0"}
+{"s": 25.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=1812779008 wbytes=0 rios=101566 wios=0 dbytes=0 dios=0"}
+{"s": 30.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=2137915392 wbytes=0 rios=121566 wios=0 dbytes=0 dios=0"}
+{"s": 35.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=2462851072 wbytes=20480 rios=141566 wios=5 dbytes=0 dios=0"}
+{"s": 40.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=2787901440 wbytes=20480 rios=161566 wios=5 dbytes=0 dios=0"}
+{"s": 45.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=3112628224 wbytes=20480 rios=181566 wios=5 dbytes=0 dios=0"}
+{"s": 50.02, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=3436945408 wbytes=20480 rios=201566 wios=5 dbytes=0 dios=0"}
+{"s": 55.03, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=3760525312 wbytes=20480 rios=221566 wios=5 dbytes=0 dios=0"}
+{"s": 60.03, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=4084129792 wbytes=20480 rios=241566 wios=5 dbytes=0 dios=0"}
+{"s": 65.03, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=4407644160 wbytes=20480 rios=261566 wios=5 dbytes=0 dios=0"}
+{"s": 70.03, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=4730646528 wbytes=24576 rios=281566 wios=6 dbytes=0 dios=0"}
+{"s": 75.03, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=5053194240 wbytes=24576 rios=301566 wios=6 dbytes=0 dios=0"}
+{"s": 80.04, "pos_gzip": [12582912, 13631488], "frazione_minima": 0.15923987315341107, "io": "8:48 rbytes=5374758912 wbytes=24576 rios=321528 wios=6 dbytes=0 dios=0"}

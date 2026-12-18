@@ -1,0 +1,74 @@
+{
+  "comando": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "bash",
+    "$CLOUD_ROOT/strumenti/classica.sh",
+    "SRR4875292"
+  ],
+  "uscita": 0,
+  "arresto": null,
+  "limite_s": 8471,
+  "tempo_processo_s": 2323.642043480002,
+  "cpu_utente_s": 5218.456232,
+  "cpu_sistema_s": 136.508028,
+  "maxrss_processo_KiB": 112754668,
+  "picco_PSS_campionato_KiB": {
+    "Pss": 112754695,
+    "Pss_Anon": 323024,
+    "Pss_File": 112431671,
+    "Pss_Shmem": 0
+  },
+  "picco_PSS_fino_ai_profili_KiB": {
+    "Pss": 112754695,
+    "Pss_Anon": 323024,
+    "Pss_File": 112431671,
+    "Pss_Shmem": 0
+  },
+  "minimo_disco_libero_byte": 193957859328,
+  "periodo_PSS_s": 1,
+  "sfasamento_massimo_campionamento_s": 1.20530805800081,
+  "campioni_PSS_validi": 2269,
+  "campioni_PSS_mancanti": 0,
+  "monotono_avvio": 17062.664910172,
+  "inizio_fasi": {
+    "pulizia": 17062.6698036,
+    "ospite": 17205.19424236,
+    "controllo_qualita": 18207.346791109,
+    "metaphlan": 18209.527916377,
+    "kraken": 18579.681318229,
+    "fine_profili": 19386.301312077
+  },
+  "chiusura_file_nativi": {
+    "metaphlan": 18570.746552605,
+    "kraken": 19386.291659702
+  },
+  "cgroup_prima": {
+    "memory.max": "267166113792",
+    "memory.current": "22813188096",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 23732684590\nuser_usec 17905730772\nsystem_usec 5826953818\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "cgroup_dopo": {
+    "memory.max": "267166113792",
+    "memory.current": "154362138624",
+    "memory.swap.max": "267166113792",
+    "memory.peak": "262153588736",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "max 100000",
+    "cpu.stat": "usage_usec 29893166821\nuser_usec 23228331384\nsystem_usec 6664835436\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "secondi_per_motore": {
+    "metaphlan": 361.21863622800083,
+    "kraken": 806.6103414730023
+  },
+  "tempo_fino_alle_due_tabelle_s": 2323.6218561019996,
+  "avvio_prima_pulizia_s": 0.004893428002105793,
+  "dopo_due_tabelle_s": 0.015293950000341283
+}

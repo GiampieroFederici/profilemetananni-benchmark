@@ -1,0 +1,9 @@
+{
+  "uscita": -15,
+  "arresto": "arresto_richiesto",
+  "motivo": [
+    "riserva_ufficio"
+  ],
+  "eventi_memoria": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+  "ora": "2026-12-01T18:03:05.054090+01:00"
+}

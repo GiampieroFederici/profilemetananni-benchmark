@@ -1,0 +1,47 @@
+PMN_STADIO	pulizia
+2026-12-02 14:08:34 [INFO] Trimming SRR4875279 with fastp ...
+2026-12-02 14:08:48 [INFO] FastQC on SRR4875279 (4 files) ...
+2026-12-02 14:09:15 [ OK ] SRR4875279 trimmed.
+PMN_STADIO	ospite
+2026-12-02 14:09:15 [INFO] Host filtering SRR4875279: pass 1 (sus_scrofa) ...
+2026-12-02 14:09:15 [INFO] Host filtering SRR4875279: pass 1, phase 1 of 2 (Bowtie2 --very-fast on all the pairs) ...
+2026-12-02 14:09:45 [INFO] [progress] 5
+2026-12-02 14:10:15 [INFO] [progress] 12
+2026-12-02 14:10:45 [INFO] [progress] 19
+2026-12-02 14:11:15 [INFO] [progress] 26
+2026-12-02 14:11:46 [INFO] [progress] 34
+2026-12-02 14:12:16 [INFO] [progress] 41
+2026-12-02 14:12:46 [INFO] [progress] 48
+2026-12-02 14:13:17 [INFO] [progress] 55
+2026-12-02 14:13:39 [INFO] Host filtering SRR4875279: pass 1, phase 2 of 2 (Bowtie2 --very-sensitive-local on the pairs left) ...
+2026-12-02 14:14:10 [INFO] [progress] 67
+2026-12-02 14:14:40 [INFO] [progress] 74
+2026-12-02 14:15:10 [INFO] [progress] 81
+2026-12-02 14:15:40 [INFO] [progress] 89
+2026-12-02 14:15:55 [INFO] Host filtering SRR4875279: pass 2 (homo_sapiens) ...
+2026-12-02 14:16:25 [INFO] [progress] 98
+2026-12-02 14:16:29 [ OK ] SRR4875279 host-filtered (2 host pass(es)).
+PMN_STADIO	controllo_qualita
+2026-12-02 14:16:30 [INFO] Running MultiQC on $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work ...
+2026-12-02 14:16:32 [ OK ] MultiQC report written to $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work/qc
+PMN_STADIO	metaphlan
+PMN_STADIO	kraken
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work/kraken/SRR4875279.k2report -o $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work/kraken/SRR4875279.bracken -k $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626/database150mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-02-2026 14:37:31
+BRACKEN SUMMARY (Kraken report: $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work/kraken/SRR4875279.k2report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 498 
+	  >> Number of species with reads > threshold: 126 
+	  >> Number of species with reads < threshold: 372 
+    >>> Total reads in sample: 984860
+	  >> Total reads kept at species level (reads > threshold): 358814
+	  >> Total reads discarded (species reads < threshold): 886
+	  >> Reads distributed: 493325
+	  >> Reads not distributed (eg. no species above threshold): 3832
+	  >> Unclassified reads: 128003
+BRACKEN OUTPUT PRODUCED: $CLOUD_ROOT/corse/F2_H02_A_T01/pmn_work/kraken/SRR4875279.bracken
+PROGRAM END TIME: 12-02-2026 14:37:31
+  Bracken complete.
+PMN_STADIO	fine_profili

@@ -1,0 +1,74 @@
+{
+  "comando": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "$WSL_HOME/foods_pmn_4919b2e6/ambiente/bin/pmn-motore",
+    "esegui",
+    "--progetto",
+    "$WSL_HOME/foods_f2_20261201/corse/F2_W02_B_T01/config.yaml"
+  ],
+  "uscita": 0,
+  "arresto": null,
+  "limite_s": 12377,
+  "tempo_processo_s": 1911.1255967509999,
+  "cpu_utente_s": 4527.739457,
+  "cpu_sistema_s": 650.971807,
+  "maxrss_processo_KiB": 7034140,
+  "picco_PSS_campionato_KiB": {
+    "Pss": 7033202,
+    "Pss_Anon": 885604,
+    "Pss_File": 6147598,
+    "Pss_Shmem": 0
+  },
+  "picco_PSS_fino_ai_profili_KiB": {
+    "Pss": 7033202,
+    "Pss_Anon": 885604,
+    "Pss_File": 6147598,
+    "Pss_Shmem": 0
+  },
+  "minimo_disco_libero_byte": 839330562048,
+  "periodo_PSS_s": 1,
+  "sfasamento_massimo_campionamento_s": 0.009303697000007105,
+  "campioni_PSS_validi": 1912,
+  "campioni_PSS_mancanti": 0,
+  "monotono_avvio": 23.207733481,
+  "inizio_fasi": {
+    "pulizia": 23.493892473,
+    "ospite": 114.544543401,
+    "controllo_qualita": 860.726655514,
+    "metaphlan": 863.073395959,
+    "kraken": 1222.222553933,
+    "riepilogo": 1930.422743449,
+    "referto": 1933.825115347
+  },
+  "chiusura_file_nativi": {
+    "metaphlan": 1221.56121168,
+    "kraken": 1930.406865652
+  },
+  "cgroup_prima": {
+    "memory.max": "8589934592",
+    "memory.swap.max": "0",
+    "memory.peak": "1919549440",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "400000 100000",
+    "cpu.stat": "usage_usec 20206785\nuser_usec 19083075\nsystem_usec 1123710\nnice_usec 0\nnr_periods 205\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "cgroup_dopo": {
+    "memory.max": "8589934592",
+    "memory.swap.max": "0",
+    "memory.peak": "7771107328",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "400000 100000",
+    "cpu.stat": "usage_usec 5355638364\nuser_usec 4626872038\nsystem_usec 728766326\nnice_usec 0\nnr_periods 19312\nnr_throttled 9012\nthrottled_usec 149774310\nnr_bursts 0\nburst_usec 0"
+  },
+  "secondi_per_motore": {
+    "metaphlan": 358.48781572100006,
+    "kraken": 708.1843117190001
+  },
+  "tempo_fino_alle_due_tabelle_s": 1906.9129731790001,
+  "avvio_prima_pulizia_s": 0.28615899199999717,
+  "dopo_due_tabelle_s": 3.9264645799999016
+}

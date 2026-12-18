@@ -1,0 +1,19 @@
+{
+  "compressi_byte": 501201823,
+  "decompressi_byte": 1941453376,
+  "coppie": 2632345,
+  "fase_ospite_byte": 3466117605,
+  "fase_profilo_byte": 3116535519,
+  "margine_report_A_byte": 134217728,
+  "stima_A_byte": 3600335333,
+  "stima_PMN_byte": 5300000000,
+  "riserva_byte": 2147483648,
+  "soglia_byte": 7447483648,
+  "libero_byte": 192425033728,
+  "filesystem": "/dev/sdb ext4   /content",
+  "id_montaggio_uscita": 555,
+  "id_montaggio_ingressi": {
+    "ERR4757841_1.fastq.gz": 555,
+    "ERR4757841_2.fastq.gz": 555
+  }
+}

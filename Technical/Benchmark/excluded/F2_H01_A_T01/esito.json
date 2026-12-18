@@ -1,0 +1,10 @@
+{
+  "id": "F2_H01_A_T01",
+  "campione": "SRR4875279",
+  "braccio": "A",
+  "piattaforma": "VM_Linux_alta_RAM",
+  "inizio": "2026-12-02T13:26:42.397288+01:00",
+  "completa": false,
+  "errore": "RuntimeError: Disponibili meno di 140 GiB per la prova ad alta RAM",
+  "fine": "2026-12-02T13:26:42.401472+01:00"
+}

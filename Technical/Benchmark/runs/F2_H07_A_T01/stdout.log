@@ -1,0 +1,38 @@
+PMN_STADIO	pulizia
+2026-12-03 06:19:11 [INFO] Trimming ERR2984773 with fastp ...
+2026-12-03 06:19:53 [INFO] FastQC on ERR2984773 (4 files) ...
+2026-12-03 06:21:03 [ OK ] ERR2984773 trimmed.
+PMN_STADIO	ospite
+2026-12-03 06:21:03 [INFO] Host filtering ERR2984773: pass 1 (homo_sapiens) ...
+2026-12-03 06:21:33 [INFO] [progress] 10
+2026-12-03 06:22:03 [INFO] [progress] 25
+2026-12-03 06:22:33 [INFO] [progress] 39
+2026-12-03 06:23:03 [INFO] [progress] 54
+2026-12-03 06:23:33 [INFO] [progress] 68
+2026-12-03 06:24:03 [INFO] [progress] 83
+2026-12-03 06:24:33 [INFO] [progress] 97
+2026-12-03 06:24:38 [ OK ] ERR2984773 host-filtered (1 host pass(es)).
+PMN_STADIO	controllo_qualita
+2026-12-03 06:24:38 [INFO] Running MultiQC on $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work ...
+2026-12-03 06:24:40 [ OK ] MultiQC report written to $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work/qc
+PMN_STADIO	metaphlan
+PMN_STADIO	kraken
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work/kraken/ERR2984773.k2report -o $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work/kraken/ERR2984773.bracken -k $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626/database150mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-03-2026 07:07:57
+BRACKEN SUMMARY (Kraken report: $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work/kraken/ERR2984773.k2report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 30 
+	  >> Number of species with reads > threshold: 15 
+	  >> Number of species with reads < threshold: 15 
+    >>> Total reads in sample: 7919116
+	  >> Total reads kept at species level (reads > threshold): 1177902
+	  >> Total reads discarded (species reads < threshold): 33
+	  >> Reads distributed: 6641645
+	  >> Reads not distributed (eg. no species above threshold): 436
+	  >> Unclassified reads: 99100
+BRACKEN OUTPUT PRODUCED: $CLOUD_ROOT/corse/F2_H07_A_T01/pmn_work/kraken/ERR2984773.bracken
+PROGRAM END TIME: 12-03-2026 07:07:58
+  Bracken complete.
+PMN_STADIO	fine_profili

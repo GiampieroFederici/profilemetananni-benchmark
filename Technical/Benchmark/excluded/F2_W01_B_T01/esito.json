@@ -1,0 +1,10 @@
+{
+  "id": "F2_W01_B_T01",
+  "campione": "SRR4875279",
+  "braccio": "B",
+  "piattaforma": "WSL",
+  "inizio": "2026-12-01T14:04:09.656365+01:00",
+  "completa": false,
+  "errore": "OSError: [Errno 12] Cannot allocate memory",
+  "fine": "2026-12-01T14:04:14.606376+01:00"
+}

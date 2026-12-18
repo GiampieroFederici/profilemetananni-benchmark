@@ -1,0 +1,8 @@
+{"evento": "inizio", "fase": "pulizia", "monotono_s": 4680.439713924}
+{"evento": "inizio", "fase": "ospite", "monotono_s": 4726.454631399}
+{"evento": "inizio", "fase": "controllo_qualita", "monotono_s": 5152.405322872}
+{"evento": "inizio", "fase": "metaphlan", "monotono_s": 5154.196132607}
+{"evento": "chiusura_tabella", "fase": "metaphlan", "monotono_s": 5423.973457217}
+{"evento": "inizio", "fase": "kraken", "monotono_s": 5432.67725439}
+{"evento": "chiusura_tabella", "fase": "kraken", "monotono_s": 6461.672883547}
+{"evento": "inizio", "fase": "fine_profili", "monotono_s": 6461.682350344}

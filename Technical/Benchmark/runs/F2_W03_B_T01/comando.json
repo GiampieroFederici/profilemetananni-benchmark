@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1,2,3",
+    "$WSL_HOME/foods_pmn_4919b2e6/ambiente/bin/pmn-motore",
+    "esegui",
+    "--progetto",
+    "$WSL_HOME/foods_f2_20261201/corse/F2_W03_B_T01/config.yaml"
+  ],
+  "pmn_home": "$WSL_HOME/foods_pmn_4919b2e6/ambiente",
+  "standard": "",
+  "eseguibili": {
+    "PMN_ENVS": "$WSL_HOME/.pmn/mamba/envs",
+    "PMN_MPA_DB": "$WSL_HOME/.pmn/db/metaphlan",
+    "PMN_FETTE": "$WSL_HOME/.pmn/db/fette",
+    "PMN_KRAKEN_COMPLETO": "$WSL_HOME/.pmn/db/kraken/k2_pluspf_20260626",
+    "PMN_KRAKEN_RAPIDO": "$WSL_HOME/.pmn/db/kraken/k2_pluspf_08gb_20260626",
+    "PMN_OSPITE": "$WSL_HOME/.pmn/db/ospite",
+    "PMN_PROVA": "$WSL_HOME/.pmn/db/prova",
+    "PMN_ROOT": "$WSL_HOME/foods_pmn_4919b2e6/codice",
+    "PMN_TMP": "$WSL_HOME/foods_pmn_4919b2e6/ambiente/tmp"
+  },
+  "cwd": "$WSL_HOME/foods_f2_20261201/corse/F2_W03_B_T01"
+}

@@ -1,0 +1,38 @@
+{
+  "kernel": "6.18.33.2-microsoft-standard-WSL2",
+  "cpu_accessibili": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "affinità_corsa": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "memoria_KiB": {
+    "MemTotal": 8128188,
+    "MemAvailable": 7419376,
+    "SwapTotal": 0
+  },
+  "ram_letta_PMN_byte": 8323264512,
+  "hash_kraken_byte": 117958174752,
+  "cgroup": {
+    "memory.max": "8589934592",
+    "memory.swap.max": "0",
+    "memory.peak": "11542528",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.peak": "0",
+    "cpu.max": "400000 100000",
+    "cpu.stat": "usage_usec 37796\nuser_usec 15118\nsystem_usec 22677\nnice_usec 0\nnr_periods 1\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+  },
+  "zswap": "assente",
+  "zram": {},
+  "utc": "2026-12-01T13:12:28.403931+00:00",
+  "boot_group": 3,
+  "cpu_model": [
+    "Intel(R) Core(TM) Ultra 9 275HX"
+  ]
+}

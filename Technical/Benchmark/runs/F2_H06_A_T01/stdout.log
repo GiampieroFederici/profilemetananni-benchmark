@@ -1,0 +1,38 @@
+PMN_STADIO	pulizia
+2026-12-02 18:21:44 [INFO] Trimming ERR4757841 with fastp ...
+2026-12-02 18:21:58 [INFO] FastQC on ERR4757841 (4 files) ...
+2026-12-02 18:22:22 [ OK ] ERR4757841 trimmed.
+PMN_STADIO	ospite
+2026-12-02 18:22:22 [INFO] Host filtering ERR4757841: pass 1 (bos_taurus) ...
+2026-12-02 18:22:22 [INFO] Host filtering ERR4757841: pass 1, phase 1 of 2 (Bowtie2 --very-fast on all the pairs) ...
+2026-12-02 18:22:57 [INFO] Host filtering ERR4757841: pass 1, phase 2 of 2 (Bowtie2 --very-sensitive-local on the pairs left) ...
+2026-12-02 18:23:27 [INFO] [progress] 62
+2026-12-02 18:23:57 [INFO] [progress] 87
+2026-12-02 18:23:57 [INFO] Host filtering ERR4757841: pass 2 (homo_sapiens) ...
+2026-12-02 18:24:27 [INFO] [progress] 92
+2026-12-02 18:24:57 [INFO] [progress] 97
+2026-12-02 18:25:08 [ OK ] ERR4757841 host-filtered (2 host pass(es)).
+PMN_STADIO	controllo_qualita
+2026-12-02 18:25:09 [INFO] Running MultiQC on $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work ...
+2026-12-02 18:25:11 [ OK ] MultiQC report written to $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work/qc
+PMN_STADIO	metaphlan
+PMN_STADIO	kraken
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work/kraken/ERR4757841.k2report -o $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work/kraken/ERR4757841.bracken -k $CLOUD_ROOT/ambiente/db/kraken/k2_pluspf_20260626/database150mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-02-2026 18:40:52
+BRACKEN SUMMARY (Kraken report: $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work/kraken/ERR4757841.k2report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 177 
+	  >> Number of species with reads > threshold: 42 
+	  >> Number of species with reads < threshold: 135 
+    >>> Total reads in sample: 2123247
+	  >> Total reads kept at species level (reads > threshold): 1187833
+	  >> Total reads discarded (species reads < threshold): 318
+	  >> Reads distributed: 851746
+	  >> Reads not distributed (eg. no species above threshold): 314
+	  >> Unclassified reads: 83036
+BRACKEN OUTPUT PRODUCED: $CLOUD_ROOT/corse/F2_H06_A_T01/pmn_work/kraken/ERR4757841.bracken
+PROGRAM END TIME: 12-02-2026 18:40:52
+  Bracken complete.
+PMN_STADIO	fine_profili
